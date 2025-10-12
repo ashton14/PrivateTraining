@@ -296,7 +296,7 @@ function App() {
                 <input 
                   type="text" 
                   id="name" 
-                  name="name" 
+                  name="from_name" 
                   required 
                 />
               </div>
@@ -306,7 +306,7 @@ function App() {
                 <input 
                   type="email" 
                   id="email" 
-                  name="email" 
+                  name="reply_to" 
                   required 
                 />
               </div>
@@ -316,7 +316,7 @@ function App() {
                 <input 
                   type="tel" 
                   id="phone" 
-                  name="phone" 
+                  name="phone_number" 
                 />
               </div>
               
