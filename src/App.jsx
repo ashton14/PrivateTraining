@@ -242,7 +242,7 @@ function App() {
                         <strong>NCAA Division I</strong> - Cal Poly San Luis Obispo
                       </div>
                     </div>
-                    <span className="career-description">5 years and 50+ appearances of Division I soccer, 2024 Big West Conference Champion.</span>
+                    <span className="career-description">5 years and 80+ appearances of Division I soccer, 2024 Big West Conference Champion.</span>
                   </li>
                   <li>
                     <div className="career-item-header">
